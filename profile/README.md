@@ -4,8 +4,8 @@
 </picture>
 
 <p align="center">
-  <a href="https://spaceworks-labs.github.io/SpaceWorks-Labs-Website/"><b>Website</b></a> ·
-  <a href="https://spaceworks-labs.github.io/SpaceWorks-Design-System/"><b>Design system</b></a> ·
+  <a href="https://spaceworkslabs.tech/"><b>Website</b></a> ·
+  <a href="https://system.spaceworkslabs.tech/"><b>Design system</b></a> ·
   <a href="https://github.com/SpaceWorks-Labs/SpaceWorks#quick-start"><b>Get started</b></a>
 </p>
 
@@ -96,8 +96,8 @@ The native clients are for the SpaceWorks hub only; the standalone apps have no 
 
 | Project | What it holds | Stack / formats |
 | --- | --- | --- |
-| [**SpaceWorks-Design-System**](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System) | **Space Works Design System v2.5** — the shared base for every Space Works product: brand guidelines v2, logo masters and the animated box mark, Patch the mascot, icons, design tokens for light and dark, components and patterns, motion templates, UX specifications and one uniform set of product rules. [Browse the site](https://spaceworks-labs.github.io/SpaceWorks-Design-System/); reusable as a Git submodule. | SVG · CSS / JSON tokens · Astro Starlight |
-| [**SpaceWorks-Labs-Website**](https://github.com/SpaceWorks-Labs/SpaceWorks-Labs-Website) | The public landing page introducing Space Works. | HTML · CSS · JavaScript · Python build script |
+| [**SpaceWorks-Design-System**](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System) | **Space Works Design System v2.6** — the shared base for every Space Works product: brand guidelines v2, logo masters and the animated box mark, Patch the mascot, icons, design tokens for light and dark, components and patterns, motion templates, UX specifications and one uniform set of product rules. [Browse the site](https://system.spaceworkslabs.tech/); reusable as a Git submodule. | SVG · CSS / JSON tokens · Astro Starlight |
+| [**SpaceWorks-Labs-Website**](https://github.com/SpaceWorks-Labs/SpaceWorks-Labs-Website) | The public website at [spaceworkslabs.tech](https://spaceworkslabs.tech/): the platform, every app and module, hardware, guides, comparisons and the docs of every repository. | Python build · HTML · CSS · JavaScript · Cloudflare Workers |
 
 **Documentation lives in each repository.** The separate SpaceWorks-Docs site has been retired: installation, self-hosting, configuration, guides and API reference now sit inside the project they describe (its README and `docs/` folder), so they change in the same pull request as the code.
 
