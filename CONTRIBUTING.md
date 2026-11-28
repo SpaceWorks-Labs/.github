@@ -30,7 +30,7 @@ You don't need to write code to make a difference.
   [**SpaceWorks-Android**](https://github.com/SpaceWorks-HQ/SpaceWorks-Android): the member apps.
 - [**SpaceWorks-Design**](https://github.com/SpaceWorks-HQ/SpaceWorks-Design): brand, tokens, icons and UX specs.
 - [**SpaceWorks-Docs**](https://github.com/SpaceWorks-HQ/SpaceWorks-Docs): guides and the API reference.
-- [**SpaceWorks-Website**](https://github.com/SpaceWorks-HQ/SpaceWorks-Website): the landing page.
+- [**SpaceWorks-Labs-Website**](https://github.com/SpaceWorks-Labs/SpaceWorks-Labs-Website): the website at [spaceworkslabs.tech](https://spaceworkslabs.tech/).
 - [**.github**](https://github.com/SpaceWorks-HQ/.github): this organisation profile and these shared guides.
 
 Not sure? Open the issue where you think it fits. We'll move it if needed.
